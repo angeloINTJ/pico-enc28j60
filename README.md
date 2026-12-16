@@ -98,9 +98,10 @@ The relevant pins on this board are:
 
 ## Installation
 
-Install it from this repository; the Arduino Library Manager does not list it yet:
-
- * Arduino IDE: download `PicoENC28J60-<version>.zip` from the
+ * Arduino IDE: open *Sketch > Include Library > Manage Libraries...*, search for
+   `PicoENC28J60` and install it. The Arduino Library Manager lists the library under
+   that name.
+ * Arduino IDE, from a file: download `PicoENC28J60-<version>.zip` from the
    [latest release](https://github.com/angeloINTJ/pico-enc28j60/releases/latest),
    then *Sketch > Include Library > Add .ZIP Library*.
  * From a clone, which makes it easy to stay up to date: clone the repository into
