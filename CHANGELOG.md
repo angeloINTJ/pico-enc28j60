@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+* The README said that the Arduino Library Manager did not list the library yet. It
+  lists it as `PicoENC28J60` (versions 1.1.0 to 1.3.1 on 2026-12-16), and the
+  installation section starts with that now.
+
 ## 1.3.1 - 2026-10-14
 
 Corrections to an example and to the documentation; the library does what 1.3.0 did.
